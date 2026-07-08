@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-b from-gray-900 to-black text-white font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-2 bg-gradient-to-r from-primary-600 to-primary-700 rounded-full font-semibold hover:from-primary-700 hover:to-primary-800 transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-2 border border-gray-600 rounded-full font-semibold hover:border-white transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-gray-800/40 backdrop-blur-sm rounded-lg p-4 hover:bg-gray-800/60 transition-all duration-200 cursor-pointer;
+  }
+
+  .badge {
+    @apply inline-block px-3 py-1 bg-primary-600/30 text-primary-100 rounded-full text-xs font-medium;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(155, 89, 182, 0.5);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(155, 89, 182, 0.7);
+}
